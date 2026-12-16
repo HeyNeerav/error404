@@ -32,7 +32,7 @@ A Java desktop application for reporting bugs in everyday reality — as if the 
 - **Activity history** — per-report event log (created, updated, status changed)
 - **Random bug** — picks a random report, shows a humorous suggested fix, and lets you cycle through more with Next
 - **Persistent storage** — SQLite database file, survives restarts
-- **Sample data** — 25 pre-loaded reality bugs on first run
+- **Sample data** — 3 pre-loaded reality bugs on first run
 
 ---
 
@@ -114,7 +114,7 @@ This downloads dependencies, compiles all sources, and produces a fat JAR at `ta
 java -jar target/error404-1.0-SNAPSHOT.jar
 ```
 
-The application creates `reality.db` in the current directory on first run and seeds it with 25 sample reports automatically.
+The application creates `reality.db` in the current directory on first run and seeds it with 3 sample reports automatically.
 
 ### Alternative: run directly with Maven
 
