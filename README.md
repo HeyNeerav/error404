@@ -8,17 +8,20 @@ A Java desktop application for reporting bugs in everyday reality — as if the 
 
 ## Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+### Home
+![Home](screenshots/home.png)
 
 ### Error Reports
-![Error Reports Table](screenshots/error-reports.png)
+![Error Reports Table](screenshots/table.png)
 
 ### Filing a New Report
-![Add Report Form](screenshots/add-report.png)
+![Add Report Form](screenshots/add.png)
 
-### Activity History
-![Activity History](screenshots/activity-history.png)
+### Editing a Report
+![Edit Report Form](screenshots/edit.png)
+
+### Deleting a Report
+![Delete Report Confirmation](screenshots/delete.png)
 
 ---
 
